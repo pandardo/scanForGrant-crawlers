@@ -1,0 +1,16 @@
+{
+  "source_id": "0a3ed109-0e7d-4aaf-aa29-bd0c7fe186d1",
+  "label": "Comune di Nuoro",
+  "note": "[auto-draft after 3 consecutive errors] Each grant is wrapped in a column div (col-md-6 col-lg-4) containing an article card with the title link inside an h3.",
+  "rule": {
+    "item_selector": "div.col-md-6.col-lg-4",
+    "link_selector": "h3 a",
+    "title_selector": "h3 a",
+    "max_pages": 5,
+    "render": false,
+    "request": {
+      "method": "GET"
+    },
+    "note": "Each grant is wrapped in a column div (col-md-6 col-lg-4) containing an article card with the title link inside an h3."
+  }
+}
